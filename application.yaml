@@ -6,9 +6,9 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/DAHAMILahcen/Gitops-repo-pitstop.git
+    repoURL: https://github.com/lahcendahami/Gitops-repo.git
     targetRevision: HEAD
-    path: infrastructure
+    path: App-Manifests
   destination:
     server: https://kubernetes.default.svc
     namespace: pitstop
